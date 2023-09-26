@@ -1,5 +1,6 @@
 * [[Home]]
 * [[プログラム]]
+  * [[アルゴリズム]]
 * [[IaaS]]
   * [[AWS(Amazon Web Services)]]
 * [[BaaS]]
