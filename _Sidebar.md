@@ -4,5 +4,7 @@
   * [[AWS(Amazon Web Services)]]
   * [[BaaS]]
     * [[EOS(Epic Online Services)]]
+    * [[PlayFab]]
+    * [[GS2([Game Server Services)]]
 * [[旅行]]
   * [[温泉]]
