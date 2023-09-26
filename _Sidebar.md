@@ -2,5 +2,7 @@
 * [[プログラム]]
 * [[インフラ]]
   * [[AWS(Amazon Web Services)]]
+  * [[BaaS]]
+    * [[EOS(Epic Online Services)]]
 * [[旅行]]
   * [[温泉]]
