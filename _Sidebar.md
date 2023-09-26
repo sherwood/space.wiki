@@ -1,6 +1,6 @@
 * [[Home]]
 * [[プログラム]]
 * [[インフラ]]
-  * [[AWS (Amazon Web Services)]]
+  * [[AWS(Amazon Web Services)]]
 * [[旅行]]
   * [[温泉]]
