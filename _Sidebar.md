@@ -8,5 +8,7 @@
   * [[EOS(Epic Online Services)]]
   * [[PlayFab]]
   * [[GS2(Game Server Services)]]
+* [[AI]]
+  * [[ChatGPT]]
 * [[旅行]]
   * [[温泉]]
